@@ -30,7 +30,7 @@ class FakeWeatherTool:
     name = "weather"
 
     async def run(self, tool_input):
-        loc = tool_input.get("location", "London")
+        loc = tool_input.get("location", "Doha")
         return type(
             "WeatherResultLike",
             (),

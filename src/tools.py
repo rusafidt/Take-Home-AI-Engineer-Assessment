@@ -165,7 +165,7 @@ class DummyWeatherTool(Tool):
         self.cache = TTLCache(ttl_seconds=cache_ttl_s)
 
     async def run(self, tool_input: Dict[str, Any]) -> WeatherResult:
-        location = (tool_input.get("location") or "London").strip()
+        location = (tool_input.get("location") or "Doha").strip()
 
         cache_key = f"weather:{location.lower()}"
         cached = self.cache.get(cache_key)

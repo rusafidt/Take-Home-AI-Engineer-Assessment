@@ -92,7 +92,7 @@ class Agent:
 
         # If the user asks for weather, we use weather tool.
         if wants_weather:
-            location = _extract_location(q) or "London"
+            location = _extract_location(q) or "Doha"
             calls.append(ToolCall(tool="weather", input={"location": location}))
             rationale_parts.append(f"Used weather tool because the query mentions weather/forecast; location='{location}'.")
 

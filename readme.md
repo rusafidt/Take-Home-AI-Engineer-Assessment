@@ -103,7 +103,7 @@ POST /qa
 
 ```json
 {
-  "query": "What's the weather in Birmingham and what is Python?"
+  "query": "What's the weather in Doha and what is Python?"
 }
 ```
 
